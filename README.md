@@ -39,7 +39,7 @@
 
 ```bash
 # 1. 克隆代码并进入目录
-cd backend
+cd mock_server
 
 # 2. 创建并激活虚拟环境 (推荐)
 python -m venv venv
@@ -67,7 +67,7 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 ```bash
 # 1. 进入前端目录
-cd frontend
+cd mock-client
 
 # 2. 安装依赖
 npm install
