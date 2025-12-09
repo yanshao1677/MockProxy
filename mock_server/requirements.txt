@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]   
+aiomysql              
+pydantic-settings    
+python-dotenv         
+httpx                 
+passlib[bcrypt]      
+python-jose[cryptography] 
+multipart             
+bcrypt==3.2.2
